@@ -13,6 +13,11 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Development of this repo has moved to the Neurobagel monorepo, [neurobagel/neurobagel](https://github.com/neurobagel/neurobagel)**, in the [`tools/federation-api`](https://github.com/neurobagel/neurobagel/tree/main/tools/federation-api) folder.
+> The [neurobagel/federation-api](https://github.com/neurobagel/federation-api) repository is now a read-only mirror of that folder: please open issues and pull requests in the monorepo.
+> To contribute, see [Working in the monorepo](#working-in-the-monorepo).
+
 Please refer to our [**official documentation**](https://neurobagel.org/user_guide/api/) for more information on Neurobagel federation and how to [deploy your own federation API](https://neurobagel.org/user_guide/getting_started/).
 
 ## Launching the API
