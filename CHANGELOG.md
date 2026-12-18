@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.2](https://github.com/neurobagel/neurobagel/compare/federation-api-v0.10.1...federation-api-v0.10.2) (2026-12-18)
+
+
+### 🔩 Dependency Updates
+
+* drop Python 3.10 support ([#53](https://github.com/neurobagel/neurobagel/issues/53)) ([@alyssadai](https://github.com/alyssadai)) ([df1771c](https://github.com/neurobagel/neurobagel/commit/df1771c1045feb58e066c683c82ae239a61b8af4))
+
 ## [0.10.1](https://github.com/neurobagel/neurobagel/compare/federation-api-v0.10.0...federation-api-v0.10.1) (2026-11-30)
 
 
